@@ -3,8 +3,6 @@
 Prism Launcher is the recommended way to play DEVGRU MC. It runs the packwiz
 installer before every launch, so your mods always match the server.
 
-This guide was tested end to end on macOS. The steps are the same on Windows
-and Linux; only the install in step 1 differs.
 
 ## What you need
 
